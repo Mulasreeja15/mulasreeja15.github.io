@@ -19,6 +19,8 @@ try:
             page.goto(base + "/")
             page.evaluate("document.fonts.ready")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"Overflow at {width}px"
+            assert not page.locator('#links a[href="#writing"]').count()
+            assert not page.locator('#writing, a[href="blog/"]').count()
             assert page.locator(".project").count() == 5
             assert page.locator(".project details").count() == 5
             assert page.locator("a[data-demo]").count() == 10
@@ -42,7 +44,7 @@ try:
             if width <= 1050:
                 page.locator("#menu").click()
                 assert page.locator("#links").is_visible()
-                page.locator('#links a[href="#writing"]').click()
+                page.locator('#links a[href="#about"]').click()
                 assert not page.locator("#links").is_visible()
             page.locator('[data-architecture="edgevision-ai"]').click()
             assert page.locator("#arch-title strong").inner_text() == "EdgeVision"
