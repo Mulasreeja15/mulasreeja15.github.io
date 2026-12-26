@@ -50,7 +50,7 @@ try:
             assert page.locator("#preview").is_visible()
             page.locator("#close").click()
             assert not errors and not missing, (errors, missing)
-            assert page.request.get(base + "/Sreeja-Mula-Resume.pdf").ok
+            assert page.request.get(base + "/Mula-Sreeja-Resume.pdf").ok
             page.goto(base + "/blog/")
             assert page.get_by_text("No published posts yet.").is_visible()
             assert not page.locator('a[href*=".drafts"]').count()
