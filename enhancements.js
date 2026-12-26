@@ -2,7 +2,9 @@ const themeButton=document.querySelector('#theme')
 function applyTheme(mode){
  document.documentElement.dataset.theme=mode;
  themeButton.textContent=mode==='light'?'☾':'☀';
- themeButton.setAttribute('aria-label',mode==='light'?'Switch to dark theme':'Switch to light theme');
+ themeButton.setAttribute('aria-label','Toggle theme');
+ themeButton.setAttribute('title','Toggle theme');
+ themeButton.setAttribute('aria-pressed',String(mode==='light'));
  try{localStorage.setItem('theme',mode)}catch{}
 }
 applyTheme(document.documentElement.dataset.theme==='light'?'light':'dark')

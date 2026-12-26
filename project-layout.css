@@ -10,3 +10,6 @@
 .project details h4{font-size:14px;margin:14px 0 4px;color:var(--lav)}
 .project details .project-subtitle{font-size:14px}
 @media(max-width:760px){.compact-grid .project-content{padding:18px}.compact-grid{gap:14px}}
+
+.model-comparison>div{grid-template-columns:74px minmax(0,1fr) 56px}
+@media(min-width:761px) and (max-width:1050px){.header #links{gap:8px;font-size:12px}.header nav{gap:8px}}
