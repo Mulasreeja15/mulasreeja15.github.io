@@ -13,3 +13,5 @@
 
 .model-comparison>div{grid-template-columns:74px minmax(0,1fr) 56px}
 @media(min-width:761px) and (max-width:1050px){.header #links{gap:8px;font-size:12px}.header nav{gap:8px}}
+
+@media(min-width:761px) and (max-width:920px){.header #links{gap:7px;font-size:11px}.header .brand{font-size:14px}}
