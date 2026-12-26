@@ -1,0 +1,12 @@
+/* Scan-friendly featured project and four compact summaries. */
+.compact-grid{align-items:start}
+.compact-grid .project.compact{display:block;padding:0;margin:0;min-width:0}
+.compact-grid .project[hidden],.project[hidden],.project-pair[hidden]{display:none!important}
+.compact-grid .project-content{display:block;padding:24px}
+.compact-grid .project-content .actions{margin:16px 0}
+.compact-grid .project-stats{margin:16px 0}
+.compact-grid .project-content details{margin:16px 0 0;overflow-wrap:anywhere}
+.compact-grid details .project-visual,.compact-grid details .image-button{margin-top:12px}
+.project details h4{font-size:14px;margin:14px 0 4px;color:var(--lav)}
+.project details .project-subtitle{font-size:14px}
+@media(max-width:760px){.compact-grid .project-content{padding:18px}.compact-grid{gap:14px}}
