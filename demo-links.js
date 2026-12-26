@@ -3,8 +3,8 @@
 const DEMO_URLS = {
   "fraud": "https://mulasreeja15.github.io/financial-fraud-detection-mlops/dashboard.html",
   "edgevision": "https://mulasreeja15.github.io/edgevision-ai/",
-  "regintel": "https://sreeja-ml-demos.lustroustrout2049.chatgpt.site/regintel",
-  "document": "https://sreeja-applied-ml.lustroustrout2049.chatgpt.site/documents",
+  "regintel": "https://mulasreeja15.github.io/regintel-ai/",
+  "document": "https://mulasreeja15.github.io/multimodal-document-intelligence/",
   "marcom": "https://github.com/Mulasreeja15/marcom-ai/blob/main/docs/LIVE_SCENARIO_RESULTS.md"
 };
 
