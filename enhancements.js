@@ -2,7 +2,9 @@ const themeButton=document.querySelector('#theme')
 function applyTheme(mode){
  document.documentElement.dataset.theme=mode;
  themeButton.textContent=mode==='light'?'☾':'☀';
- themeButton.setAttribute('aria-label',mode==='light'?'Switch to dark theme':'Switch to light theme');
+ themeButton.setAttribute('aria-label','Toggle theme');
+ themeButton.setAttribute('title','Toggle theme');
+ themeButton.setAttribute('aria-pressed',String(mode==='light'));
  try{localStorage.setItem('theme',mode)}catch{}
 }
 applyTheme(document.documentElement.dataset.theme==='light'?'light':'dark')
@@ -63,11 +65,11 @@ archTabs.forEach(b=>b.addEventListener('click',()=>setArchitecture(b.dataset.arc
 document.querySelectorAll('[data-architecture]').forEach(a=>a.addEventListener('click',()=>setArchitecture(a.dataset.architecture)))
 setArchitecture('marcom-ai')
 function showOperatingPoint(more){
- const alerts=more?131:93,caught=more?70:61;const falseAlerts=alerts-caught,missed=77-caught;
+ const alerts=more?93:55,caught=more?61:52;const falseAlerts=alerts-caught,missed=77-caught;
  for(const [id,val] of Object.entries({alerts,caught,false:falseAlerts,missed}))document.getElementById(id).textContent=val
  document.querySelector('#baseline').setAttribute('aria-pressed',String(!more));document.querySelector('#review-more').setAttribute('aria-pressed',String(more))
  document.querySelector('#risk-found').style.width=(caught/77*100)+'%';document.querySelector('#risk-missed').style.width=(missed/77*100)+'%'
- document.querySelector('#experiment-note').textContent=more?'38 extra reviews catch 9 additional frauds: 29 extra false alerts and 9 fewer missed frauds.':'Baseline threshold: 61 of 77 frauds found. A lower threshold increases analyst workload.'
+ document.querySelector('#experiment-note').textContent=more?'Selected threshold: 61 of 77 caught (79.22% recall). 38 extra reviews, 9 more frauds and 29 extra false alerts.':'Stricter threshold: 52 of 77 caught (67.53% recall). A lower threshold increases analyst workload.'
 }
 document.querySelector('#baseline').addEventListener('click',()=>showOperatingPoint(false))
 document.querySelector('#review-more').addEventListener('click',()=>showOperatingPoint(true))

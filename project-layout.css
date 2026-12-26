@@ -1,0 +1,28 @@
+/* Scan-friendly featured project and four compact summaries. */
+.compact-grid{align-items:start}
+.compact-grid .project.compact{display:block;padding:0;margin:0;min-width:0}
+.compact-grid .project[hidden],.project[hidden],.project-pair[hidden]{display:none!important}
+.compact-grid .project-content{display:block;padding:24px}
+.compact-grid .project-content .actions{margin:16px 0}
+.compact-grid .project-stats{margin:16px 0}
+.compact-grid .project-content details{margin:16px 0 0;overflow-wrap:anywhere}
+.compact-grid details .project-visual,.compact-grid details .image-button{margin-top:12px}
+.project details h4{font-size:14px;margin:14px 0 4px;color:var(--lav)}
+.project details .project-subtitle{font-size:14px}
+@media(max-width:760px){.compact-grid .project-content{padding:18px}.compact-grid{gap:14px}}
+
+.model-comparison>div{grid-template-columns:74px minmax(0,1fr) 56px}
+@media(min-width:761px) and (max-width:1050px){.header #links{gap:8px;font-size:12px}.header nav{gap:8px}}
+
+@media(min-width:761px) and (max-width:920px){.header #links{gap:7px;font-size:11px}.header .brand{font-size:14px}}
+
+/* Keep the additional Writing link from crowding the navigation at tablet widths. */
+@media(min-width:761px) and (max-width:1050px){
+  .header nav{gap:12px;height:65px}
+  #menu{display:block;margin-left:auto}
+  .header #links{display:none;position:absolute;top:65px;left:0;right:0;background:var(--panel);padding:18px 20px;border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;gap:14px;font-size:14px}
+  .header #links.open{display:flex}
+}
+.hero-copy,.hero-visual,.project-content,.compact-grid>article,.impact>div{min-width:0}
+.project-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:420px){.hero h1{font-size:clamp(2.8rem,12.5vw,4rem)}.impact>div{overflow-wrap:anywhere}.architecture-panel,.experiment-panel{padding:14px}.github-strip .btn{max-width:100%}}
